@@ -12,7 +12,7 @@
 | Windows 10/11 (대부분의 PC) | `OhMySpot-Setup-버전-x64.exe` · 무설치 `OhMySpot-Portable-버전-x64.zip` |
 | Windows on ARM | `OhMySpot-Setup-버전-arm64.exe` · 무설치 `OhMySpot-Portable-버전-arm64.zip` |
 
-1.1.0부터는 앱 안에서 새 판을 알려 주고 바로 설치합니다(설정 › 정보 › 업데이트).
+앱 안 업데이트가 들어간 판부터는 새 판을 앱이 알려 주고 바로 설치합니다(설정 › 정보 › 업데이트).
 
 ## 처음 열 때
 
