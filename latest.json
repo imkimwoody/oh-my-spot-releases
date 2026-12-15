@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-15",
+  "notes": "첫 정식 판",
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.0",
+  "windows": {
+    "x64": {
+      "setup": {
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.0/OhMySpot-Setup-1.0.0-x64.exe",
+        "sha256": "2123fb14e1e4751e543441304f176910c459570c6ae6cda013062f2bffe383ea",
+        "size": 74846226
+      },
+      "portable": {
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.0/OhMySpot-Portable-1.0.0-x64.zip",
+        "sha256": "208aa308eef704afc462fb2a5778622455b212e0ae2abdae930a32c754626efe",
+        "size": 99317883
+      }
+    },
+    "arm64": {
+      "setup": {
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.0/OhMySpot-Setup-1.0.0-arm64.exe",
+        "sha256": "8252ef9bd5b2436a321685744c102887f96d8c0f2f038ff48d6c7b15205752fb",
+        "size": 68669636
+      },
+      "portable": {
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.0/OhMySpot-Portable-1.0.0-arm64.zip",
+        "sha256": "6ec17bf118d03864eb877ecec5c43e869cfe22789247b5c2ee8fc907308a9696",
+        "size": 93907337
+      }
+    }
+  }
+}
