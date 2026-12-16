@@ -2,45 +2,40 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.0</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.1</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.0.0</title>
-      <pubDate>Tue, 15 Dec 2026 23:38:57 +0000</pubDate>
-      <sparkle:version>141</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Oh My Spot 1.0.1</title>
+      <pubDate>Wed, 16 Dec 2026 00:17:58 +0000</pubDate>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">## Oh My Spot 1.0.0
+      <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">## Oh My Spot 1.0.1
 
-첫 정식 판입니다. macOS와 Windows를 함께 올립니다.
+1.0.0을 쓰고 있다면 앱 안에서 바로 받을 수 있습니다(**설정 › 정보 › 지금 확인** 또는 **업데이트 확인…** 메뉴).
 
 ### 이번에 바뀐 점
-- 버전을 **1.0.0**으로 정리했습니다(macOS·Windows 같은 번호).
-- **설정 › 정보**: 맨 위에 앱 아이콘·이름·버전·설명, 그 아래 한 줄로 **만든 사람 김우디 · kimwoody.com**, 맨 아래 저작권 줄.
-- 확대 기능 정리: **확대하며 판서**(macOS ⌃⇧Z · Windows Ctrl+1)는 화면을 멈춰 확대하고 판서 막대를 함께 엽니다. 모든 확대는 **Esc**로 끝내고, 1배까지 줄여도 꺼지지 않습니다. 실시간 확대·렌즈 돋보기 배율은 macOS ⇧↑↓·⇧휠, Windows Ctrl+↑↓·Ctrl+휠.
-- 실행 막대를 숨기면 판서 막대도 숨김(⇧H / Shift+H로 보이기).
-- **앱 안 업데이트**: 하루 한 번 새 판을 확인하고, 알림에서 바로 내려받아 설치한 뒤 다시 실행합니다. **설정 › 정보 › 지금 확인** 또는 **업데이트 확인…** 메뉴(macOS 메뉴 막대 › 도움말, Windows 트레이)로 바로 확인할 수 있고, 자동 확인은 끌 수 있습니다.
-- 확대를 켜면 1배에서 부드럽게 커지며 시작합니다(Windows에서 커졌다 작아졌다 깜빡이던 문제 고침).
-- 웹캠 **얼굴 따라가기**에서 가장자리가 검게 비던 문제 고침.
+- **글 쓰는 중에도 휠로 글자 크기**: 텍스트 도구로 글을 쓰고 있을 때 마우스 휠을 굴리면 쓰는 글이 바로 커지고 작아집니다(한 칸에 1pt). 확대 중이어도 배율은 그대로입니다.
+- Windows 설정 › 판서: **기본 색**은 색 12개를 설명 아래 한 줄로, **빈 칠판 양식**은 펼침 목록으로 바꿔 설명이 좁게 꺾이던 정렬을 고쳤습니다.
+- Windows: 업데이트 확인 창이 다른 앱 뒤에 가려지지 않고 앞에 뜹니다.
 
 ### 내려받기
 | 운영체제 | 파일 |
 |---|---|
-| macOS 14 이상 | `OhMySpot-1.0.0-mac.dmg` (또는 `.zip`) |
-| Windows 10/11 (대부분의 PC) | `OhMySpot-Setup-1.0.0-x64.exe` · 무설치 `OhMySpot-Portable-1.0.0-x64.zip` |
-| Windows on ARM (Surface Pro X·Copilot+ PC 등) | `OhMySpot-Setup-1.0.0-arm64.exe` · 무설치 `OhMySpot-Portable-1.0.0-arm64.zip` |
+| macOS 14 이상 | `OhMySpot-1.0.1-mac.dmg` (또는 `.zip`) |
+| Windows 10/11 (대부분의 PC) | `OhMySpot-Setup-1.0.1-x64.exe` · 무설치 `OhMySpot-Portable-1.0.1-x64.zip` |
+| Windows on ARM (Surface Pro X·Copilot+ PC 등) | `OhMySpot-Setup-1.0.1-arm64.exe` · 무설치 `OhMySpot-Portable-1.0.1-arm64.zip` |
 
 ### 설치
 **macOS**
 1. dmg를 열고 **Oh My Spot**을 **Applications**로 끌어다 놓습니다(이전 판은 먼저 종료).
 2. 처음 열 때 경고가 뜨면 **시스템 설정 › 개인정보 보호 및 보안**에서 **&quot;그래도 열기&quot;**를 누릅니다.
    또는 `xattr -dr com.apple.quarantine &quot;/Applications/Oh My Spot.app&quot;`
-3. 자세한 방법은 저장소의 `app/INSTALL.md`.
 
 **Windows**
-- 설치 파일: 실행하면 이전 판(0.x) 위에 그대로 덮어 설치되고 설정은 유지됩니다. 아직 서명 전이라 SmartScreen 경고가 뜨면 **추가 정보 › 실행**을 누릅니다.
+- 설치 파일: 이전 판 위에 그대로 덮어 설치되고 설정은 유지됩니다. 아직 서명 전이라 SmartScreen 경고가 뜨면 **추가 정보 › 실행**을 누릅니다.
 - 무설치 zip: 아무 폴더에 풀고 `OhMySpot.exe`를 실행합니다. 설정·캡처 기록은 그 폴더 안 `Data`에 저장됩니다.</pre>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.0/OhMySpot-1.0.0-mac.zip" sparkle:edSignature="U5+hCNrMmVTjP349BDWL9VE3I9uL0JDQV8Busli2Y6eNQEqE/DS8M0s7DwUIHBUTXiZyB8rpsaZOWkzM07cdCA==" length="23000681" type="application/octet-stream"/>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.1/OhMySpot-1.0.1-mac.zip" sparkle:edSignature="TYlPhbctgvjNH5f0zZSbj95fVNXX4Djg7ifKunEgXAms0Tc1e66nX6ugfu7/3eZvX7oXUc4P5+L5cBdLbcRrBA==" length="23000632" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
