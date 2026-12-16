@@ -12,8 +12,7 @@
 [![내려받기 수](https://img.shields.io/github/downloads/imkimwoody/oh-my-spot-releases/total?style=flat-square&label=%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0&color=555)](https://github.com/imkimwoody/oh-my-spot-releases/releases)
 
 <!-- downloads:buttons -->
-<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.2/OhMySpot-1.0.2-mac.dmg"><img src="https://img.shields.io/badge/macOS-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 내려받기" height="34"></a>&nbsp;
-<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.2/OhMySpot-Setup-1.0.2-x64.exe"><img src="https://img.shields.io/badge/Windows-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-0067B8?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 내려받기" height="34"></a>
+<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.2/OhMySpot-1.0.2-mac.dmg"><img src="https://img.shields.io/badge/macOS-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 내려받기" height="34"></a>&nbsp;&nbsp;<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.2/OhMySpot-Setup-1.0.2-x64.exe"><img src="https://img.shields.io/badge/Windows-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-0067B8?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 내려받기" height="34"></a>
 <!-- /downloads:buttons -->
 
 <br>
