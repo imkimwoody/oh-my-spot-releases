@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.4</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.5</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.0.4</title>
-      <pubDate>Thu, 17 Dec 2026 00:14:05 +0000</pubDate>
-      <sparkle:version>145</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Oh My Spot 1.0.5</title>
+      <pubDate>Thu, 17 Dec 2026 01:11:13 +0000</pubDate>
+      <sparkle:version>146</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li><b>실행 막대를 접어 두면 판서 막대도 접힘</b>: 실행 막대가 접혀 있을 때 판서(또는 확대하며 판서)를 켜면 판서 막대도 <b>손잡이 + 지금 도구 단추 하나</b>로 작게 시작합니다. 단추에는 지금 쓰는 도구가 앰버로 보이고, 도구 키를 누르면 그 도구로 바뀝니다. 단추를 누르면 이번 판서 동안 펼쳐지고, 판서 중에 실행 막대를 접거나 펴면 판서 막대도 따라갑니다. 실행 막대를 <b>숨겨</b> 두었다면 지금처럼 판서 막대도 숨기며, ⇧H(Shift+H)로 보이게 하면 접힌 모양으로 나옵니다. (Mac·Windows)</li><li><b>숨긴 핀 다시 보이기</b>: 캡처나 QR 코드 핀을 숨기면 실행 막대에 <b>핀 단추와 빨간 숫자(숨긴 개수)</b>가 생기고, 누르면 숨긴 핀이 모두 다시 나타납니다(막대를 접어 둬도 보임). 메뉴바·트레이의 핀 메뉴에도 &quot;숨긴 핀 N개 다시 보이기&quot;가 생기고, 숨길 때 다시 보이는 방법을 짧게 알려 줍니다. (Mac·Windows)</li><li><b>확대하며 판서할 때 화면이 마우스를 따라다니지 않음</b>: 이제 그리기 전에도 화면이 가만히 있고, 포인터를 <b>화면 가장자리에 대면 그쪽으로 천천히 밀립니다</b>. 판서 막대·실행 막대 위에서는 밀리지 않습니다. 그리기 시작하면 지금처럼 화면이 멈춥니다. (Mac·Windows)</li><li><b>확대할 때 열려 있던 메뉴도 함께 확대</b>: 오른쪽 클릭 메뉴 같은 것이 열린 채로 확대하며 판서를 켜면, 메뉴가 닫히기 전에 화면을 먼저 찍어서 확대된 화면에 메뉴가 그대로 남습니다. (Mac·Windows)</li><li><b>전체 화면 캡처 편집 막대가 화면 밖으로 밀려나던</b> 문제를 고쳤습니다. 이제 편집 창 안쪽 아래에 보입니다. (Mac·Windows)</li><li>Windows: 캡처 저장 위치를 묻는 창이 <b>다른 창 뒤에 숨어 안 보이던</b> 문제를 고쳤습니다. 저장에 실패하면 이유를 알려 줍니다.</li><li>Windows: <b>커서 강조 동그라미가 미세하게 떨리던</b> 문제를 고쳤습니다. 이제 화면 주기에 맞춰 포인터를 고르게 따라갑니다.</li><li>Windows: <b>렌즈 돋보기의 앰버 테두리가 깜빡이며 사라지던</b> 문제를 고쳤습니다. 특히 포인터를 움직일 때 테두리가 렌즈 밑에 깔려 안 보일 때가 있었습니다.</li><li>실행 막대를 숨긴 채 확대하며 판서할 때 키가 듣는지 Mac·Windows 모두 다시 확인했습니다. Windows에서 한글 입력 상태일 때 도구 키(T·R·E 등)가 안 먹던 것은 1.0.2에서 고친 문제이므로, 1.0.1 이하를 쓰신다면 이번 판으로 업데이트해 주세요.</li></ul>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.4/Oh-My-Spot-1.0.4-mac.zip" sparkle:edSignature="vayqt79VyZpAYaIwTVABoLqi6l5+moSSk4rwLZr5fA6UFccaAE/JStEhCYvw/q5PKNXw5go8GXpiOKzvgH/FAQ==" length="23163044" type="application/octet-stream"/>
+      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li><b>전체 화면 캡처를 누르면 바로 찍힘</b>: 예전에는 &quot;캡처 후 기본 동작&quot;이 편집 창(기본값)이면 화면과 같은 크기의 편집 창이 떠서 찍혔는지 알기 어렵고 판서 막대만 아래에 보였습니다. 이제 화면이 <b>잠깐 하얗게 번쩍이며 바로 찍히고</b>, 저장 위치 설정대로 <b>저장하면서 클립보드에도 복사</b>합니다(&quot;매번 묻기&quot;면 저장 창이 뜹니다). 기본 동작이 복사·핀이면 지금처럼 복사·핀으로 합니다. 편집은 최근 캡처에서 열 수 있습니다. (Mac·Windows)</li></ul>]]></description>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.5/Oh-My-Spot-1.0.5-mac.zip" sparkle:edSignature="wBk8leWPY7PIgFqj9S4exQMHTzDnZFvTnrGk52yqqOyASTJnQPEGOsuOgJQUZV6m7sF/YuZ1WXePjjqcQCHnAg==" length="23167376" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
