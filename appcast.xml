@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.6</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.7</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.0.6</title>
-      <pubDate>Thu, 17 Dec 2026 02:01:17 +0000</pubDate>
-      <sparkle:version>147</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <title>Oh My Spot 1.0.7</title>
+      <pubDate>Thu, 17 Dec 2026 02:43:58 +0000</pubDate>
+      <sparkle:version>148</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li><b>전체 화면 캡처 뒤 바로 판서</b>: 전체 화면 캡처를 하면 화면 오른쪽 아래에 <b>방금 찍은 그림이 작게</b> 떴다가 5초 뒤 사라집니다(마우스를 올리고 있는 동안은 그대로). <b>누르면 편집 창이 열려 바로 판서</b>하고 저장·복사·핀으로 마무리합니다. 마우스를 올리면 <b>편집 · 핀 · 닫기</b> 단추가 보입니다. (Mac·Windows)</li><li><b>최근 캡처를 편집 창으로</b>: 메뉴바·트레이의 <b>최근 캡처</b> 맨 위에 <b>&quot;마지막 캡처 편집하기&quot;</b>가 생겼고, 지난 캡처도 하나씩 편집 창으로 열 수 있습니다. (Mac·Windows)</li><li>Windows: <b>업데이트 창 색</b>이 설정 창과 같아졌습니다. 밝게 테마에서는 앱 테마 색으로, 어둡게 테마에서는 설정 창과 같은 바탕으로 보입니다.</li></ul>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-1.0.6-mac.zip" sparkle:edSignature="b+dHG1vU+u9nHIpkITmrJPJDiE49Xp1i4vJnZQ0Ou5N5J0k7uuZQKYPnwaUUHdW7FqiHL4ISUzkpL3BoOQLTBg==" length="23188545" type="application/octet-stream"/>
+      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li>Windows: <b>업데이트 창 아래 단추 줄</b>도 밝게 테마에서 창 바탕색과 같아졌습니다(흰 띠 대신 가는 구분선만). 어둡게 테마는 그대로입니다.</li><li>macOS: 달라진 기능은 없고, Windows와 판 번호를 맞췄습니다.</li></ul>]]></description>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.7/Oh-My-Spot-1.0.7-mac.zip" sparkle:edSignature="aSwOH4/3uyNFB8LTInQsf9namJ0PQc3NPlACqw6SsxP3yf5jy/MQPoALsAF3qpRY2Odhg5QX0rWXFfzvcCrwCg==" length="23188553" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

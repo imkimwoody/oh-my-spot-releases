@@ -1,31 +1,31 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "date": "2026-12-17",
-  "notes": "• 전체 화면 캡처 뒤 바로 판서: 전체 화면 캡처를 하면 화면 오른쪽 아래에 방금 찍은 그림이 작게 떴다가 5초 뒤 사라집니다(마우스를 올리고 있는 동안은 그대로). 누르면 편집 창이 열려 바로 판서하고 저장·복사·핀으로 마무리합니다. 마우스를 올리면 편집 · 핀 · 닫기 단추가 보입니다. (Mac·Windows)\n• 최근 캡처를 편집 창으로: 메뉴바·트레이의 최근 캡처 맨 위에 \"마지막 캡처 편집하기\"가 생겼고, 지난 캡처도 하나씩 편집 창으로 열 수 있습니다. (Mac·Windows)\n• Windows: 업데이트 창 색이 설정 창과 같아졌습니다. 밝게 테마에서는 앱 테마 색으로, 어둡게 테마에서는 설정 창과 같은 바탕으로 보입니다.",
-  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.6",
+  "notes": "• Windows: 업데이트 창 아래 단추 줄도 밝게 테마에서 창 바탕색과 같아졌습니다(흰 띠 대신 가는 구분선만). 어둡게 테마는 그대로입니다.\n• macOS: 달라진 기능은 없고, Windows와 판 번호를 맞췄습니다.",
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.7",
   "windows": {
     "x64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-Setup-1.0.6-x64.exe",
-        "sha256": "2dafe8d1c2f21187bd3d20ce8fdf0f73054c7bcf17f27d617e77cc28bc815e16",
-        "size": 74893560
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.7/Oh-My-Spot-Setup-1.0.7-x64.exe",
+        "sha256": "340e3e6e7473a36d1b24b69cb402fda03263f26ee90c327f61176013f8726487",
+        "size": 74880174
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-Portable-1.0.6-x64.zip",
-        "sha256": "8b361fd202aac8dd16728f6338509ca76e2e661cb16257f1518f85d637ffc6fb",
-        "size": 99368958
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.7/Oh-My-Spot-Portable-1.0.7-x64.zip",
+        "sha256": "389da56ec6e6e37455783224f9ba9ddc3055d614f7c55dd4a7ebe16b20962202",
+        "size": 99369279
       }
     },
     "arm64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-Setup-1.0.6-arm64.exe",
-        "sha256": "5ef98b0831d2bb558e8453fb3f0a5bb9b3a4ab428e8d3608a1f18c935808fea5",
-        "size": 68711486
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.7/Oh-My-Spot-Setup-1.0.7-arm64.exe",
+        "sha256": "acd946853ad4fc26ecd1245e391286ade94b38caa14117ca507ed61f6d96ddbd",
+        "size": 68713200
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-Portable-1.0.6-arm64.zip",
-        "sha256": "fa4135c2ce6ff131f1b572b36c011e63210274311e7b1dcf77d6312c5224f2f4",
-        "size": 93958371
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.7/Oh-My-Spot-Portable-1.0.7-arm64.zip",
+        "sha256": "a78afb7ba9db72d7ab10199c51951fdf866b7a6949a6fe45e043f834499fe503",
+        "size": 93958695
       }
     }
   }
