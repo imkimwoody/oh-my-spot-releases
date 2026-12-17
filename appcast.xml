@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.5</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.6</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.0.5</title>
-      <pubDate>Thu, 17 Dec 2026 01:11:13 +0000</pubDate>
-      <sparkle:version>146</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>Oh My Spot 1.0.6</title>
+      <pubDate>Thu, 17 Dec 2026 02:01:17 +0000</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li><b>전체 화면 캡처를 누르면 바로 찍힘</b>: 예전에는 &quot;캡처 후 기본 동작&quot;이 편집 창(기본값)이면 화면과 같은 크기의 편집 창이 떠서 찍혔는지 알기 어렵고 판서 막대만 아래에 보였습니다. 이제 화면이 <b>잠깐 하얗게 번쩍이며 바로 찍히고</b>, 저장 위치 설정대로 <b>저장하면서 클립보드에도 복사</b>합니다(&quot;매번 묻기&quot;면 저장 창이 뜹니다). 기본 동작이 복사·핀이면 지금처럼 복사·핀으로 합니다. 편집은 최근 캡처에서 열 수 있습니다. (Mac·Windows)</li></ul>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.5/Oh-My-Spot-1.0.5-mac.zip" sparkle:edSignature="wBk8leWPY7PIgFqj9S4exQMHTzDnZFvTnrGk52yqqOyASTJnQPEGOsuOgJQUZV6m7sF/YuZ1WXePjjqcQCHnAg==" length="23167376" type="application/octet-stream"/>
+      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li><b>전체 화면 캡처 뒤 바로 판서</b>: 전체 화면 캡처를 하면 화면 오른쪽 아래에 <b>방금 찍은 그림이 작게</b> 떴다가 5초 뒤 사라집니다(마우스를 올리고 있는 동안은 그대로). <b>누르면 편집 창이 열려 바로 판서</b>하고 저장·복사·핀으로 마무리합니다. 마우스를 올리면 <b>편집 · 핀 · 닫기</b> 단추가 보입니다. (Mac·Windows)</li><li><b>최근 캡처를 편집 창으로</b>: 메뉴바·트레이의 <b>최근 캡처</b> 맨 위에 <b>&quot;마지막 캡처 편집하기&quot;</b>가 생겼고, 지난 캡처도 하나씩 편집 창으로 열 수 있습니다. (Mac·Windows)</li><li>Windows: <b>업데이트 창 색</b>이 설정 창과 같아졌습니다. 밝게 테마에서는 앱 테마 색으로, 어둡게 테마에서는 설정 창과 같은 바탕으로 보입니다.</li></ul>]]></description>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.6/Oh-My-Spot-1.0.6-mac.zip" sparkle:edSignature="b+dHG1vU+u9nHIpkITmrJPJDiE49Xp1i4vJnZQ0Ou5N5J0k7uuZQKYPnwaUUHdW7FqiHL4ISUzkpL3BoOQLTBg==" length="23188545" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
