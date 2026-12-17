@@ -1,31 +1,31 @@
 {
-  "version": "1.0.3",
-  "date": "2026-12-16",
-  "notes": "• 글꼴을 보면서 고르기: 판서 글꼴 목록(설정 › 판서 › 텍스트 › 글꼴)에서 글꼴 이름을 그 글꼴로 보여 주고, 아래에 보기 글(가나다 ABC abc 123)을 붙였습니다. 한글 글꼴이 먼저 나오고, 이름은 우리말로(맑은 고딕·Apple SD 산돌고딕 Neo 등) 보이며, 찾기 칸에 우리말·영어 이름 어느 쪽으로 넣어도 찾습니다.\n• 웹캠 화면 보정: 웹캠 꾸미기의 배경 아래에 밝기 · 대비 · 채도 · 색온도 밀대를 넣었습니다. 가운데가 그대로이고, 처음대로를 누르면 한 번에 되돌립니다. 배경 효과를 쓰지 않아도 적용되고, 녹화·화면 공유에도 그대로 나갑니다.\n• 고른 단추를 또렷한 앰버로: 실행 막대·판서 막대에서 고른 도구·켜진 기능, 묶음 창의 고른 줄, 굵기 창의 고른 칸이 어둡게 테마에서 탁한 흙빛으로 보이던 것을 꽉 찬 앰버 + 짙은 아이콘으로 바꿨습니다(밝게·어둡게, Mac·Windows 모두 같은 색).\n• Windows: 어둡게 테마에서 실행 막대를 접으면 단추가 검게 보이던 문제를 고쳤습니다. 이제 펼쳤을 때와 같은 색입니다.\n• Windows: 판서 막대에서 묶음 창(도형·도장)이나 굵기 창을 닫은 뒤 첫 클릭이 막대 대신 화면에 찍히던 문제(빈 칠판 단추가 안 먹고 점·도장이 찍힘)를 고쳤습니다.\n• Windows: 작업 관리자에 Oh My Spot으로 보입니다.\n• 내려받는 파일 이름을 Oh-My-Spot-…으로 바꿨습니다(예: Oh-My-Spot-1.0.3-mac.dmg).",
-  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.3",
+  "version": "1.0.4",
+  "date": "2026-12-17",
+  "notes": "• 실행 막대를 접어 두면 판서 막대도 접힘: 실행 막대가 접혀 있을 때 판서(또는 확대하며 판서)를 켜면 판서 막대도 손잡이 + 지금 도구 단추 하나로 작게 시작합니다. 단추에는 지금 쓰는 도구가 앰버로 보이고, 도구 키를 누르면 그 도구로 바뀝니다. 단추를 누르면 이번 판서 동안 펼쳐지고, 판서 중에 실행 막대를 접거나 펴면 판서 막대도 따라갑니다. 실행 막대를 숨겨 두었다면 지금처럼 판서 막대도 숨기며, ⇧H(Shift+H)로 보이게 하면 접힌 모양으로 나옵니다. (Mac·Windows)\n• 숨긴 핀 다시 보이기: 캡처나 QR 코드 핀을 숨기면 실행 막대에 핀 단추와 빨간 숫자(숨긴 개수)가 생기고, 누르면 숨긴 핀이 모두 다시 나타납니다(막대를 접어 둬도 보임). 메뉴바·트레이의 핀 메뉴에도 \"숨긴 핀 N개 다시 보이기\"가 생기고, 숨길 때 다시 보이는 방법을 짧게 알려 줍니다. (Mac·Windows)\n• 확대하며 판서할 때 화면이 마우스를 따라다니지 않음: 이제 그리기 전에도 화면이 가만히 있고, 포인터를 화면 가장자리에 대면 그쪽으로 천천히 밀립니다. 판서 막대·실행 막대 위에서는 밀리지 않습니다. 그리기 시작하면 지금처럼 화면이 멈춥니다. (Mac·Windows)\n• 확대할 때 열려 있던 메뉴도 함께 확대: 오른쪽 클릭 메뉴 같은 것이 열린 채로 확대하며 판서를 켜면, 메뉴가 닫히기 전에 화면을 먼저 찍어서 확대된 화면에 메뉴가 그대로 남습니다. (Mac·Windows)\n• 전체 화면 캡처 편집 막대가 화면 밖으로 밀려나던 문제를 고쳤습니다. 이제 편집 창 안쪽 아래에 보입니다. (Mac·Windows)\n• Windows: 캡처 저장 위치를 묻는 창이 다른 창 뒤에 숨어 안 보이던 문제를 고쳤습니다. 저장에 실패하면 이유를 알려 줍니다.\n• Windows: 커서 강조 동그라미가 미세하게 떨리던 문제를 고쳤습니다. 이제 화면 주기에 맞춰 포인터를 고르게 따라갑니다.\n• Windows: 렌즈 돋보기의 앰버 테두리가 깜빡이며 사라지던 문제를 고쳤습니다. 특히 포인터를 움직일 때 테두리가 렌즈 밑에 깔려 안 보일 때가 있었습니다.\n• 실행 막대를 숨긴 채 확대하며 판서할 때 키가 듣는지 Mac·Windows 모두 다시 확인했습니다. Windows에서 한글 입력 상태일 때 도구 키(T·R·E 등)가 안 먹던 것은 1.0.2에서 고친 문제이므로, 1.0.1 이하를 쓰신다면 이번 판으로 업데이트해 주세요.",
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.4",
   "windows": {
     "x64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.3/Oh-My-Spot-Setup-1.0.3-x64.exe",
-        "sha256": "bd43f42eaf19a81e2472a75707de6e9a69c55cbe7d57e518e8ad96aef6c8223b",
-        "size": 74883502
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.4/Oh-My-Spot-Setup-1.0.4-x64.exe",
+        "sha256": "ff7a74b6c237d23bb0f8ac510c7a522d4cce7489f7efdf80ce5ba26354d46021",
+        "size": 74887698
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.3/Oh-My-Spot-Portable-1.0.3-x64.zip",
-        "sha256": "bea0df48203292612544d66f3c63f9885bbb0bb1d5699056dd99723c2bf6cc8a",
-        "size": 99355263
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.4/Oh-My-Spot-Portable-1.0.4-x64.zip",
+        "sha256": "b5652a7914e79b1eeb5b0e211e70888c157aa43f997059ed1e412a78e144b307",
+        "size": 99363709
       }
     },
     "arm64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.3/Oh-My-Spot-Setup-1.0.3-arm64.exe",
-        "sha256": "2175299cb0ea646b95fac3921d8ab00da2634b1d90dbeb24ed2db22ebc28541b",
-        "size": 68707411
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.4/Oh-My-Spot-Setup-1.0.4-arm64.exe",
+        "sha256": "b7c433f85812e1d8cd655fbbbca34b6632df1fbfc2ab762ace8aaad01402e2b1",
+        "size": 68714116
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.3/Oh-My-Spot-Portable-1.0.3-arm64.zip",
-        "sha256": "e5f0eae0e22e326398f6f61c340ed74fbf3676f5ffc7afb2acedc1731c434660",
-        "size": 93944673
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.4/Oh-My-Spot-Portable-1.0.4-arm64.zip",
+        "sha256": "2150c70b6f55fc34dca6c5d163e8656e3f77d527669e98c125001d7b4bf94eda",
+        "size": 93953118
       }
     }
   }
