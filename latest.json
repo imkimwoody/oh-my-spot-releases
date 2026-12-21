@@ -1,31 +1,31 @@
 {
-  "version": "1.0.8",
-  "date": "2026-12-18",
-  "notes": "• 웹캠 빠른 보정: 웹캠 꾸미기 › 화면 보정에 자연스럽게 · 밝게 · 따뜻하게 · 선명하게 · 차분하게 · 흑백 단추를 넣었습니다. 누르면 밝기·대비·채도·색온도가 한 번에 바뀌고, 같은 단추를 다시 누르면 원래대로 돌아갑니다.\n• Windows: Zoom 같은 회의 앱과 웹캠을 함께 쓸 수 있게 카메라를 다른 앱과 나눠 쓰는 방식으로 먼저 엽니다. 그래도 영상이 안 들어오면 [다시 시도 · 다른 카메라 · Windows 카메라 설정]을 고를 수 있습니다.\n• macOS: 웹캠을 열지 못하거나 영상이 끊기면 \"다른 앱이 이 카메라를 쓰는 중일 수 있습니다\"라고 알려 줍니다.\n• Windows: 업데이트 알림이 이제 자동으로 뜹니다. 앱을 켜면 30초 뒤, 켜 둔 동안에는 6시간마다 확인합니다. 새 판 창이 다른 창 뒤에 숨지 않고, 발표 중에는 끝난 뒤에 뜹니다. 트레이 메뉴 맨 위에서도 설치할 수 있습니다(macOS도 6시간마다 확인).\n• 전체 화면 캡처 편집: 판서 막대가 화면 맨 아래가 아니라 판서할 때처럼 화면 위 가운데에 나옵니다.\n• 명단 뽑기\n• 길게 눌러도 한 번만 뽑힙니다.\n• 도는 중에 Esc를 누르면 결과를 바로 보여 줍니다(한 번 더 누르면 닫힘).\n• 도는 중에는 되돌리기를 할 수 없습니다.\n• \"뽑힌 사람 빼기\"를 켜면 이미 뽑힌 이름이 도는 화면에도 나오지 않습니다.\n• Windows에서 제비 32장·카드 47장 이상일 때 칸이 화면 밖까지 커지던 문제를 고쳤습니다.\n• 설정의 \"명단 고치기\"는 명단 창만 엽니다. 청중에게 보이는 뽑기 화면은 열지 않습니다.\n• 명단 창은 \"청중에게 보이지 않는다\"고 단정하지 않습니다. 다른 앱의 화면 공유에는 보일 수 있으면 그렇게 알려 줍니다.\n• 밝은 화면에서 강조 글자를 더 진하게 해서 잘 읽히게 했습니다.\n• 점수판 조 가져오기: 9조 이상을 가져오면 뒤 조가 빠지던 문제를 고쳤습니다. 이제는 8조 이하로 나눠 달라고 알려 줍니다. Windows에서도 모둠 이름과 점수는 그대로 두고 구성원만 바꿉니다.\n• 모두 멈추기: 녹화 중에 누르면 \"녹화는 계속됩니다 · 끝내기: (키)\"라고 알려 줍니다.\n• macOS: 캡처 편집을 닫을 때 \"버릴까요?\"에서 Return은 이제 \"취소\"입니다.",
-  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.0.8",
+  "version": "1.2.0",
+  "date": "2026-12-21",
+  "notes": "• 명단 뽑기 새 단장 — 스포트라이트 무대\n• 뽑는 동안 앰버 조명이 이름 칸을 옮겨 다니다가, 뽑힌 사람에게 멈춥니다. 밝게·어둡게 모두 같은 앰버 빛입니다.\n• 다 뽑히면 화면이 어두워지고 큰 이름 카드로 공개합니다. Space(또는 [계속])를 누르면 다음으로 넘어갑니다. 카드 모양에서는 뽑힌 칸에 \"당첨\" 도장이 남습니다.\n• 오늘만 빼기: 결석한 사람을 오늘 하루만 뽑기에서 뺍니다. 이름 칸을 오른쪽 클릭하거나 위쪽 [오늘만 빼기] 메뉴에서 고르고, 다음 날이면 저절로 다시 들어갑니다.\n• 발표 순서 탭: 뽑힌 순서대로 \"지금 · 다음\" 발표자를 크게 보여 줍니다. Space로 다음 발표자로 넘어가고, [순서 복사]로 목록을 붙여 넣을 수 있습니다.\n• 모두 뽑히면 \"한 바퀴 끝\"을 알려 주고, [새로 시작]으로 다시 돌립니다.\n• 뽑기 설정에서 긴장감 길이(짧게·보통·길게)와 효과음을 고릅니다. 효과음은 새로 만든 소리입니다.\n• 남은 사람 수와 진행 막대를 위에 보여 주고, 어둡게에서도 막대·무대·카드가 또렷이 나뉘게 다시 칠했습니다.\n• 키 입력 표시 하위 메뉴: 메뉴 막대(Windows는 트레이) › 발표 진행 › 키 입력 표시에서 위치(아래 가운데·위 가운데·왼쪽 아래·오른쪽 아래·포인터 옆·직접 옮기기)와 크기(작게·보통·크게·아주 크게)를 바로 고릅니다. 고르면 바로 한 번 띄워 보여 줍니다.\n• 알림·창 다듬기\n• 화면 아래 알림(토스트)이 두 줄까지 보이고, 글 길이에 맞춰 머무는 시간이 바뀝니다. 화면 읽기 프로그램(VoiceOver·내레이터)도 읽어 줍니다.\n• macOS: QR 코드·쪽 번호 입력 창을 앱 모양 대화 창으로 바꿨습니다(Return = 확인, Esc = 취소).\n• Windows: 색 고르기·글꼴 고르기·확인 창을 앱 모양으로 바꿨습니다. 트레이 메뉴는 모서리를 둥글게 하고, 고른 줄을 앰버로 표시합니다.\n• 여러 곳의 주황·초록 강조 색을 앱 앰버 하나로 맞추고, 화면 문구 말투를 고르게 다듬었습니다.\n• Windows: 확인 창이 떠 있는 동안 단축키가 눌리던 문제, 캡처 편집 작은 창에서 Esc가 버리기 확인까지 띄우던 문제, 어둡게에서 창이 잠깐 하얗게 깜박이던 문제, 조 나누기 칸이 잘리던 문제를 고쳤습니다.",
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.2.0",
   "windows": {
     "x64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.8/Oh-My-Spot-Setup-1.0.8-x64.exe",
-        "sha256": "e5f755b429c2ca925be7a028159451367c5708e17b63c617fdef4d8a445a53ed",
-        "size": 74886700
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.0/Oh-My-Spot-Setup-1.2.0-x64.exe",
+        "sha256": "c8b60d76e6ad95528edfcdc5e6838341cef0a1b05362b898cf4f1b7fac0caa3e",
+        "size": 75282923
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.8/Oh-My-Spot-Portable-1.0.8-x64.zip",
-        "sha256": "d4c259ccca00f5bf72c7f1c5bd288eacb56b0877719730600e2489a63d0290e9",
-        "size": 99377876
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.0/Oh-My-Spot-Portable-1.2.0-x64.zip",
+        "sha256": "a33ab4bd19e5a703ae1b38f7005f5a4e0005c7aee3aefed84e6e7b8a6f5aa1e4",
+        "size": 99797356
       }
     },
     "arm64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.8/Oh-My-Spot-Setup-1.0.8-arm64.exe",
-        "sha256": "ef3388f16a46f17cc7af89322e53d9b05a532c7ed8aabc2b043dfb1d2ff485e1",
-        "size": 68714682
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.0/Oh-My-Spot-Setup-1.2.0-arm64.exe",
+        "sha256": "cbfeb815fa1e7971f2de7143460f30e64cc5bc701e6c1a972e23bf6b74b10e47",
+        "size": 69117274
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.0.8/Oh-My-Spot-Portable-1.0.8-arm64.zip",
-        "sha256": "deeace560a794a1cb6a8088444f9a1f662e437aea616002bd8c3e130a60d0d77",
-        "size": 93967290
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.0/Oh-My-Spot-Portable-1.2.0-arm64.zip",
+        "sha256": "dd224fddcc71dfc30acd639e3558bff1aa73c4fadad8a9f9bbd563c8d324fcdc",
+        "size": 94386774
       }
     }
   }
