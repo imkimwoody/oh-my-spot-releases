@@ -1,31 +1,53 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "date": "2026-12-22",
-  "notes": "• 명단 뽑기 카드: 조명이 아무 칸으로나 튀지 않고 옆 칸으로 차례차례 옮겨 가다 점점 느려져 뽑힌 칸에서 멈춥니다. 제비뽑기에서 Space로 뽑을 때도 같습니다.\n• 명단 뽑기 돌림판: 천천히 출발해 빨라졌다가 살며시 멈춥니다. 화살표도 칸을 넘을 때마다 밀렸다가 돌아옵니다.\n• Windows: 돌림판이 도는 동안 화면이 끊기지 않게 원판과 화살표만 움직이도록 바꿨습니다.\n• 돌림판·제비뽑기의 \"한 명씩\" 표시를 다른 뽑기의 인원 조정 칸과 같은 모양으로 맞췄습니다.",
-  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.2.2",
+  "notes": "• 뽑기 효과음: 소리를 모두 새로 만들었습니다. 뽑는 동안 톡톡 소리가 점점 높아지다가 이름이 나올 때 종소리로 마무리됩니다.\n\n• 돌림판 소리: 나무 핀이 스치는 소리로 바꿨고, 느려질수록 묵직해집니다.\n\n• 업데이트 안내: 바뀐 점을 새 기능·개선·고침으로 나누고 제목을 굵게 넣어 읽기 쉽게 했습니다.\n\n• 소리 끊김: 새 소리가 날 때마다 앞 소리의 울림이 뚝 끊기던 문제를 고쳤습니다.",
+  "items": [
+    {
+      "kind": "개선",
+      "title": "뽑기 효과음",
+      "text": "소리를 모두 새로 만들었습니다. 뽑는 동안 톡톡 소리가 점점 높아지다가 이름이 나올 때 종소리로 마무리됩니다."
+    },
+    {
+      "kind": "개선",
+      "title": "돌림판 소리",
+      "text": "나무 핀이 스치는 소리로 바꿨고, 느려질수록 묵직해집니다."
+    },
+    {
+      "kind": "개선",
+      "title": "업데이트 안내",
+      "text": "바뀐 점을 새 기능·개선·고침으로 나누고 제목을 굵게 넣어 읽기 쉽게 했습니다."
+    },
+    {
+      "kind": "고침",
+      "title": "소리 끊김",
+      "text": "새 소리가 날 때마다 앞 소리의 울림이 뚝 끊기던 문제를 고쳤습니다."
+    }
+  ],
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.2.3",
   "windows": {
     "x64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.2/Oh-My-Spot-Setup-1.2.2-x64.exe",
-        "sha256": "8136e3c70f5cd359eef264c614611b8e2759b0717a26fae3f54b781a0ee2899f",
-        "size": 75670094
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.3/Oh-My-Spot-Setup-1.2.3-x64.exe",
+        "sha256": "7d7af415f4abf28a3456acd42a7e97d40d5d818884651cedbbdafe872dfa16dc",
+        "size": 76252281
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.2/Oh-My-Spot-Portable-1.2.2-x64.zip",
-        "sha256": "a355139ded7980c0d75481c89eda9fb61a4116ec305b529659cb9f5c7c4dd465",
-        "size": 100192132
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.3/Oh-My-Spot-Portable-1.2.3-x64.zip",
+        "sha256": "34bd3784645e5817eb39834e54c18d116ae0f0aeea76811da50a3a70bd2481bf",
+        "size": 100919282
       }
     },
     "arm64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.2/Oh-My-Spot-Setup-1.2.2-arm64.exe",
-        "sha256": "a90e5366150619e0606aec6b343713b15e9767fd591299bcc40f0cf2dc1084c9",
-        "size": 69492191
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.3/Oh-My-Spot-Setup-1.2.3-arm64.exe",
+        "sha256": "978cb78a27cf77143d4bff8da0edaf060f1c5350b360a3c9e0e43ae6a2dcc2ab",
+        "size": 70071200
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.2/Oh-My-Spot-Portable-1.2.2-arm64.zip",
-        "sha256": "44497f7e006640ee8219917f724b3e8afb99cc87119019053ef16885542f475d",
-        "size": 94781536
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.3/Oh-My-Spot-Portable-1.2.3-arm64.zip",
+        "sha256": "05abdffd43f64ee55c22425f44999b6112c33b4da95f3deca455e6f94855eff6",
+        "size": 95508701
       }
     }
   }
