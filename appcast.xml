@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.2.1</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.2.2</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.2.1</title>
-      <pubDate>Mon, 21 Dec 2026 07:32:44 +0000</pubDate>
-      <sparkle:version>151</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Oh My Spot 1.2.2</title>
+      <pubDate>Tue, 22 Dec 2026 03:15:37 +0000</pubDate>
+      <sparkle:version>152</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li>Windows: 일부 PC에서 <b>명단 뽑기의 조명이 안 보이고 효과음이 안 나던 문제</b>를 고쳤습니다. 조명 그림과 효과음을 앱 안에 넣었고, Windows Media Player가 없는 PC(N·KN판 등)에서도 소리가 납니다.</li><li>명단 뽑기에서 고른 탭·모양 글씨가 갈색으로 보이던 것을 앱의 다른 화면과 같은 앰버로 바꿨습니다.</li><li>밝은 화면에서는 뽑힌 사람 공개 카드도 밝게(흰 카드·앰버 테두리) 나옵니다. 어두운 화면은 그대로입니다.</li><li>명단 창의 바탕과 입력 칸을 뽑기 창과 같은 모양으로 맞췄습니다.</li><li>효과음을 켜면 그 자리에서 한 번 들려줍니다.</li><li>표현 다듬기: &quot;오늘만 빼기&quot;는 <b>결석</b>(결석으로 표시·결석 취소, 다음 날 저절로 풀림)으로, &quot;뜸 들이기&quot;는 <b>뽑는 시간</b>으로 바꿨습니다.</li></ul>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.1/Oh-My-Spot-1.2.1-mac.zip" sparkle:edSignature="RIesmSKWmVt6hVvrvUJyvhDVb5EBMhKbmN+7OWEfi+bF1kG7GJ9At2SSN0K/0tX9Nunpp5tj7ItPLCITEM3/AQ==" length="23968276" type="application/octet-stream"/>
+      <description><![CDATA[<style>body{font-family:-apple-system;font-size:13px;line-height:1.45}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}</style><ul><li>명단 뽑기 <b>카드</b>: 조명이 아무 칸으로나 튀지 않고 옆 칸으로 차례차례 옮겨 가다 점점 느려져 뽑힌 칸에서 멈춥니다. 제비뽑기에서 Space로 뽑을 때도 같습니다.</li><li>명단 뽑기 <b>돌림판</b>: 천천히 출발해 빨라졌다가 살며시 멈춥니다. 화살표도 칸을 넘을 때마다 밀렸다가 돌아옵니다.</li><li>Windows: 돌림판이 도는 동안 화면이 끊기지 않게 원판과 화살표만 움직이도록 바꿨습니다.</li><li>돌림판·제비뽑기의 &quot;한 명씩&quot; 표시를 다른 뽑기의 인원 조정 칸과 같은 모양으로 맞췄습니다.</li></ul>]]></description>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.2.2/Oh-My-Spot-1.2.2-mac.zip" sparkle:edSignature="StrXLjHDdqAzdnX558ODKd5gnB7I1D87IXzarfJaVc5gHeP236OnWzc1OaBiBQt6NIZ+6psh02bBdXrWbtMUDg==" length="23977890" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
