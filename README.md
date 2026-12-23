@@ -12,7 +12,7 @@
 [![내려받기 수](https://img.shields.io/github/downloads/imkimwoody/oh-my-spot-releases/total?style=flat-square&label=%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0&color=555)](https://github.com/imkimwoody/oh-my-spot-releases/releases)
 
 <!-- downloads:buttons -->
-<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-1.3.0-mac.dmg"><img src="https://img.shields.io/badge/macOS-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 내려받기" height="34"></a>&nbsp;&nbsp;<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-Setup-1.3.0-x64.exe"><img src="https://img.shields.io/badge/Windows-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-0067B8?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 내려받기" height="34"></a>
+<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-1.3.1-mac.dmg"><img src="https://img.shields.io/badge/macOS-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-1C1C1E?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 내려받기" height="34"></a>&nbsp;&nbsp;<a href="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Setup-1.3.1-x64.exe"><img src="https://img.shields.io/badge/Windows-%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-0067B8?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 내려받기" height="34"></a>
 <!-- /downloads:buttons -->
 
 <br>
@@ -71,11 +71,11 @@
 <!-- downloads:table -->
 | | 권장 | 다른 형식 |
 |:--|:--|:--|
-| 🍎 **macOS** 14 이상<br><sub>Apple Silicon · Intel</sub> | [**설치용 dmg**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-1.3.0-mac.dmg)<br><sub>`Oh-My-Spot-1.3.0-mac.dmg` · 25.6 MB</sub> | [**앱만 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-1.3.0-mac.zip)<br><sub>`Oh-My-Spot-1.3.0-mac.zip` · 23.3 MB</sub> |
-| 🪟 **Windows** 10 · 11<br><sub>대부분의 PC (x64)</sub> | [**설치 파일**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-Setup-1.3.0-x64.exe)<br><sub>`Oh-My-Spot-Setup-1.3.0-x64.exe` · 72.7 MB</sub> | [**무설치 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-Portable-1.3.0-x64.zip)<br><sub>`Oh-My-Spot-Portable-1.3.0-x64.zip` · 96.3 MB</sub> |
-| 🪟 **Windows on ARM**<br><sub>Surface Pro X · Copilot+ PC 등</sub> | [**설치 파일**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-Setup-1.3.0-arm64.exe)<br><sub>`Oh-My-Spot-Setup-1.3.0-arm64.exe` · 66.8 MB</sub> | [**무설치 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.0/Oh-My-Spot-Portable-1.3.0-arm64.zip)<br><sub>`Oh-My-Spot-Portable-1.3.0-arm64.zip` · 91.1 MB</sub> |
+| 🍎 **macOS** 14 이상<br><sub>Apple Silicon · Intel</sub> | [**설치용 dmg**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-1.3.1-mac.dmg)<br><sub>`Oh-My-Spot-1.3.1-mac.dmg` · 25.6 MB</sub> | [**앱만 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-1.3.1-mac.zip)<br><sub>`Oh-My-Spot-1.3.1-mac.zip` · 23.5 MB</sub> |
+| 🪟 **Windows** 10 · 11<br><sub>대부분의 PC (x64)</sub> | [**설치 파일**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Setup-1.3.1-x64.exe)<br><sub>`Oh-My-Spot-Setup-1.3.1-x64.exe` · 72.7 MB</sub> | [**무설치 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Portable-1.3.1-x64.zip)<br><sub>`Oh-My-Spot-Portable-1.3.1-x64.zip` · 96.3 MB</sub> |
+| 🪟 **Windows on ARM**<br><sub>Surface Pro X · Copilot+ PC 등</sub> | [**설치 파일**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Setup-1.3.1-arm64.exe)<br><sub>`Oh-My-Spot-Setup-1.3.1-arm64.exe` · 66.8 MB</sub> | [**무설치 zip**](https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Portable-1.3.1-arm64.zip)<br><sub>`Oh-My-Spot-Portable-1.3.1-arm64.zip` · 91.1 MB</sub> |
 
-<sub>지금 판 **1.3.0** · [지난 판 모두 보기](https://github.com/imkimwoody/oh-my-spot-releases/releases)</sub>
+<sub>지금 판 **1.3.1** · [지난 판 모두 보기](https://github.com/imkimwoody/oh-my-spot-releases/releases)</sub>
 <!-- /downloads:table -->
 
 > [!TIP]
