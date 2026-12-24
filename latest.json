@@ -1,48 +1,58 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-23",
-  "notes": "• 회의 모드: 단축키(macOS ⌃⌥⇧M, Windows Ctrl+Alt+Shift+M) 하나로 발표자 메모와 명단을 숨기고 발표 모드를 켭니다. 다시 누르면 켜기 전 상태로 돌아갑니다.\n\n• 회의 전 점검: 회의 모드를 켜기 전에 웹캠 영상과 마이크 소리가 들어오는지, 화면을 공유하면 어떤 창이 보이는지 알려 줍니다.\n\n• 녹화 준비 창: 범위, 마이크, 시스템 소리, 웹캠 순서로 정리하고 마이크 소리 크기를 막대로 보여 줍니다. 자세한 웹캠 꾸미기는 [꾸미기…]에서 고릅니다.",
+  "version": "1.4.0",
+  "date": "2026-12-24",
+  "notes": "• 녹화 자르기: 녹화를 마치면 자르기 화면이 먼저 열립니다. 필요 없는 부분을 나눠서 빼고, 지루한 부분은 빨리 감기로 줄일 수 있습니다. 뺀 부분은 언제든 되살립니다.\n\n• 자막: T 키로 자막을 넣고 바로 글을 씁니다. 모양 4가지와 크기 3가지가 있고, 화면 위나 아래에 놓을 수 있습니다.\n\n• 지난 녹화 편집: 캡처·녹화 메뉴에서 예전 녹화를 열면 하던 편집이 그대로 이어집니다. 다른 영상 파일도 열 수 있습니다.\n\n• 실행 취소와 다시 실행: 자르기, 자막, 꾸미기에서 한 일을 되돌리거나 다시 할 수 있습니다.\n\n• 녹화 꾸미기: 일부 화면 크기에서 미리보기와 내보낸 영상이 비스듬히 기울어 나오던 문제를 고쳤습니다.",
   "items": [
     {
       "kind": "새 기능",
-      "title": "회의 모드",
-      "text": "단축키(macOS ⌃⌥⇧M, Windows Ctrl+Alt+Shift+M) 하나로 발표자 메모와 명단을 숨기고 발표 모드를 켭니다. 다시 누르면 켜기 전 상태로 돌아갑니다."
+      "title": "녹화 자르기",
+      "text": "녹화를 마치면 자르기 화면이 먼저 열립니다. 필요 없는 부분을 나눠서 빼고, 지루한 부분은 빨리 감기로 줄일 수 있습니다. 뺀 부분은 언제든 되살립니다."
     },
     {
       "kind": "새 기능",
-      "title": "회의 전 점검",
-      "text": "회의 모드를 켜기 전에 웹캠 영상과 마이크 소리가 들어오는지, 화면을 공유하면 어떤 창이 보이는지 알려 줍니다."
+      "title": "자막",
+      "text": "T 키로 자막을 넣고 바로 글을 씁니다. 모양 4가지와 크기 3가지가 있고, 화면 위나 아래에 놓을 수 있습니다."
+    },
+    {
+      "kind": "새 기능",
+      "title": "지난 녹화 편집",
+      "text": "캡처·녹화 메뉴에서 예전 녹화를 열면 하던 편집이 그대로 이어집니다. 다른 영상 파일도 열 수 있습니다."
     },
     {
       "kind": "개선",
-      "title": "녹화 준비 창",
-      "text": "범위, 마이크, 시스템 소리, 웹캠 순서로 정리하고 마이크 소리 크기를 막대로 보여 줍니다. 자세한 웹캠 꾸미기는 [꾸미기…]에서 고릅니다."
+      "title": "실행 취소와 다시 실행",
+      "text": "자르기, 자막, 꾸미기에서 한 일을 되돌리거나 다시 할 수 있습니다."
+    },
+    {
+      "kind": "고침",
+      "title": "녹화 꾸미기",
+      "text": "일부 화면 크기에서 미리보기와 내보낸 영상이 비스듬히 기울어 나오던 문제를 고쳤습니다."
     }
   ],
-  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.3.1",
+  "page": "https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.4.0",
   "windows": {
     "x64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Setup-1.3.1-x64.exe",
-        "sha256": "d8cbaaf1e77603266c7599f5e41ff1aa756b572b93bbc014a43352066970ce66",
-        "size": 76263830
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.4.0/Oh-My-Spot-Setup-1.4.0-x64.exe",
+        "sha256": "5770ddee51bdd2e9acfcf695f1eae2853beaee129d0c1a2eace474b3170982ac",
+        "size": 76296475
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Portable-1.3.1-x64.zip",
-        "sha256": "8632fb1673bde35fe54f49405d652c8cb8f216477a73fe3fe4a2ec393d17bf9e",
-        "size": 100936475
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.4.0/Oh-My-Spot-Portable-1.4.0-x64.zip",
+        "sha256": "271570e9a5ead0ea116996b0de431ab8caae2b2b0fda2a6ed1be4862947ebd50",
+        "size": 100985978
       }
     },
     "arm64": {
       "setup": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Setup-1.3.1-arm64.exe",
-        "sha256": "407086497ce9b664eeb2732ad2ede43fa8e7ffecc97cbd8f3812bca9368a9877",
-        "size": 70065405
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.4.0/Oh-My-Spot-Setup-1.4.0-arm64.exe",
+        "sha256": "435e36d00f4b9088b509a65e69d5a02562a413517800aa5e5db1a2f7f58dba77",
+        "size": 70114309
       },
       "portable": {
-        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-Portable-1.3.1-arm64.zip",
-        "sha256": "8d46274c17216549d08bf957b8f03a40d8cfd630afbd138e80330b9a30d9abb7",
-        "size": 95525857
+        "url": "https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.4.0/Oh-My-Spot-Portable-1.4.0-arm64.zip",
+        "sha256": "a5be08da23e4242ca755d64e6c602f9570314ec7afcfe394ab9a39f424210dd0",
+        "size": 95575354
       }
     }
   }

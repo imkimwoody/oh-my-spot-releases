@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Oh My Spot</title>
-    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.3.1</link>
+    <link>https://github.com/imkimwoody/oh-my-spot-releases/releases/tag/v1.4.0</link>
     <language>ko</language>
     <item>
-      <title>Oh My Spot 1.3.1</title>
-      <pubDate>Wed, 23 Dec 2026 03:44:07 +0000</pubDate>
-      <sparkle:version>155</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <title>Oh My Spot 1.4.0</title>
+      <pubDate>Thu, 24 Dec 2026 03:27:27 +0000</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 :root{color-scheme:light dark;--t:#171C27;--s:#525A68;--r:rgba(0,0,0,.10);--n:rgba(0,0,0,.07)}
@@ -22,8 +22,8 @@ section{margin:0 0 14px}
 .h{font-size:14px;font-weight:700;line-height:1.4;margin-bottom:2px}
 .h+.d{color:var(--s)}.d b{color:var(--t);font-weight:600}
 code{font-family:ui-monospace,Menlo,monospace;font-size:12px;padding:0 4px;border-radius:4px;background:var(--n)}
-</style><section><span class="k new">새 기능</span><div class="i"><div class="h">회의 모드</div><div class="d">단축키(macOS ⌃⌥⇧M, Windows Ctrl+Alt+Shift+M) 하나로 발표자 메모와 명단을 숨기고 발표 모드를 켭니다. 다시 누르면 켜기 전 상태로 돌아갑니다.</div></div><div class="i"><div class="h">회의 전 점검</div><div class="d">회의 모드를 켜기 전에 웹캠 영상과 마이크 소리가 들어오는지, 화면을 공유하면 어떤 창이 보이는지 알려 줍니다.</div></div></section><section><span class="k up">개선</span><div class="i"><div class="h">녹화 준비 창</div><div class="d">범위, 마이크, 시스템 소리, 웹캠 순서로 정리하고 마이크 소리 크기를 막대로 보여 줍니다. 자세한 웹캠 꾸미기는 [꾸미기…]에서 고릅니다.</div></div></section>]]></description>
-      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.3.1/Oh-My-Spot-1.3.1-mac.zip" sparkle:edSignature="dUC2TypQcCqSLs3upSPqvKIB1Ln/yHYYyVaTfvM7sgHD10U9gXw15qEP6lCKfi2EDzR+fqYnVbjO/DQsjTwuAg==" length="24600959" type="application/octet-stream"/>
+</style><section><span class="k new">새 기능</span><div class="i"><div class="h">녹화 자르기</div><div class="d">녹화를 마치면 자르기 화면이 먼저 열립니다. 필요 없는 부분을 나눠서 빼고, 지루한 부분은 빨리 감기로 줄일 수 있습니다. 뺀 부분은 언제든 되살립니다.</div></div><div class="i"><div class="h">자막</div><div class="d">T 키로 자막을 넣고 바로 글을 씁니다. 모양 4가지와 크기 3가지가 있고, 화면 위나 아래에 놓을 수 있습니다.</div></div><div class="i"><div class="h">지난 녹화 편집</div><div class="d">캡처·녹화 메뉴에서 예전 녹화를 열면 하던 편집이 그대로 이어집니다. 다른 영상 파일도 열 수 있습니다.</div></div></section><section><span class="k up">개선</span><div class="i"><div class="h">실행 취소와 다시 실행</div><div class="d">자르기, 자막, 꾸미기에서 한 일을 되돌리거나 다시 할 수 있습니다.</div></div></section>]]></description>
+      <enclosure url="https://github.com/imkimwoody/oh-my-spot-releases/releases/download/v1.4.0/Oh-My-Spot-1.4.0-mac.zip" sparkle:edSignature="T6DfBOAbvbi/ljJnY7D4mUdLAD2kutjoVjCT89zilV6BcfARJO+hqcCRETGdUb9G+qBiZynIIXmZBpQxWGyNDQ==" length="25490156" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
